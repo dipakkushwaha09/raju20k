@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4ead5">
+  <meta name="description" content="राजू पुरैनी और सुलेखा देवी के ₹20,000 ऋण का 3% मासिक साधारण ब्याज रिकॉर्ड।">
+  <title>राजू पुरैनी → सुलेखा देवी | बही-खाता</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=Noto+Sans+Devanagari:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="book">
+    <div class="spine" aria-hidden="true"></div>
+
+    <header class="cover">
+      <p class="stamp">बही-खाता · ऋण हिसाब</p>
+      <h1>उधार का हिसाब</h1>
+      <div class="parties">
+        <div class="party">
+          <span class="role">देने वाले</span>
+          <strong>राजू पुरैनी</strong>
+        </div>
+        <div class="flow" aria-hidden="true"><span>₹ 20,000</span></div>
+        <div class="party">
+          <span class="role">लेने वाली</span>
+          <strong>सुलेखा देवी</strong>
+        </div>
+      </div>
+      <p class="meta-line">तारीख: <b>02 दिसंबर 2026</b> &nbsp;•&nbsp; दर: <b>3% प्रति माह</b></p>
+    </header>
+
+    <section class="totals" aria-labelledby="t">
+      <h2 id="t" class="sr">कुल हिसाब</h2>
+      <div class="big">
+        <span class="lbl">कुल देय रकम</span>
+        <strong id="total">…</strong>
+      </div>
+      <div class="split">
+        <div><span class="lbl">मूलधन</span><strong id="principal">₹20,000</strong></div>
+        <div class="plus" aria-hidden="true">+</div>
+        <div><span class="lbl">अब तक का ब्याज</span><strong id="interest">…</strong></div>
+      </div>
+    </section>
+
+    <section class="ledger">
+      <h2>लेन-देन का रिकॉर्ड</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>तारीख</th><th>विवरण</th><th>दर</th><th>बीता समय</th><th>मूलधन</th><th>ब्याज</th>
+          </tr>
+        </thead>
+        <tbody id="ledger-body">
+          <tr><td colspan="6">हिसाब तैयार हो रहा है…</td></tr>
+        </tbody>
+      </table>
+      <p class="note"><b>गणना:</b> <span id="calculation">…</span></p>
+    </section>
+
+    <footer>
+      <p>साधारण ब्याज · 1 महीना = 30 दिन · चक्रवृद्धि नहीं</p>
+      <p id="updated-at">स्वचालित हिसाब</p>
+    </footer>
+  </main>
+</body>
+</html>
